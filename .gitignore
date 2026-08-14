@@ -1,0 +1,25 @@
+# Ignore generated build output, keep only deployable files
+*
+!/.gitignore
+!index.html
+!manifest.json
+!version.json
+!flutter_service_worker.js
+!flutter.js
+!main.dart.js
+!main.dart.js.map
+!assets/
+!assets/**
+!icons/
+!icons/**
+!canvaskit/
+!canvaskit/**
+!*.js
+!*.css
+!*.png
+!*.svg
+!*.ico
+!*.json
+!*.txt
+!*.webmanifest
+!*.map
